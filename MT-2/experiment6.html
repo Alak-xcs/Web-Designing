@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 6 - E-commerce Product Page</title>
+<style>
+  /* Page text, colors and fonts */
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+  }
+
+  /* Outer container: border, padding, width */
+  .container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 15px;
+    border: 2px solid #333;
+  }
+
+  /* Header */
+  header {
+    background-color: #2b2f38;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 24px;
+  }
+
+  /* Product card: width, margin, border, padding */
+  .product-card {
+    width: 320px;
+    margin: 0 auto;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #fafafa;
+  }
+
+  /* Image: fixed width and height */
+  .product-card img {
+    width: 100%;
+    height: 250px;
+    border: 1px solid #ddd;
+    background-color: #f0f0f0;
+    display: block;
+  }
+
+  .product-card h2 {
+    font-size: 18px;
+    margin: 12px 0 5px 0;
+  }
+
+  .description {
+    font-size: 13px;
+    color: #555;
+    margin: 0 0 10px 0;
+  }
+
+  .price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1a7a3a;
+    margin-bottom: 12px;
+  }
+
+  .old-price {
+    font-size: 13px;
+    color: #888;
+    text-decoration: line-through;
+    margin-left: 8px;
+    font-weight: normal;
+  }
+
+  /* Button */
+  .btn {
+    width: 100%;
+    height: 40px;
+    background-color: #0b5ed7;
+    color: #ffffff;
+    border: none;
+    border-radius: 3px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+
+  .btn:hover {
+    background-color: #084298;
+  }
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>ShopEasy</h1>
+    </header>
+
+    <div class="product-card">
+      <!-- T-shirt drawn as an inline SVG so no internet or image file is needed -->
+      <img alt="Classic Cotton T-Shirt"
+           src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 250'><path d='M95 15 L205 15 L250 45 L232 90 L210 80 L210 235 L90 235 L90 80 L68 90 L50 45 Z' fill='%23205a3c'/></svg>">
+
+      <h2>Classic Cotton T-Shirt</h2>
+      <p class="description">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+      <div class="price">₹799 <span class="old-price">₹1,199</span></div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+</body>
+</html>

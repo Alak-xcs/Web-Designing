@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 7 - Navigation Menu</title>
+<style>
+  body {
+    font-family: "Times New Roman", serif;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .container {
+    border: 2px solid #333;
+    padding: 5px 5px 20px 5px;
+  }
+
+  /* BLOCK: header takes the full width */
+  header {
+    display: block;
+    background-color: #b5b5b5;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  /* INLINE: highlights a word within a line of text */
+  .highlight {
+    display: inline;
+    color: #d32f2f;
+  }
+
+  /* FLOAT: first menu, links placed side by side */
+  .nav-float a {
+    float: left;
+    background-color: #8fb4d9;
+    color: #1a3a5c;
+    padding: 8px 10px;
+    margin: 5px 8px 5px 0;
+    text-decoration: none;
+  }
+
+  /* CLEAR: stops following content from wrapping around floated links */
+  .clear {
+    clear: both;
+  }
+
+  /* INLINE-BLOCK: second menu, horizontal items that keep block features */
+  .nav-inline a {
+    display: inline-block;
+    background-color: #7ed957;
+    color: #1b3d10;
+    padding: 8px 10px;
+    margin: 5px 8px 5px 0;
+    text-decoration: none;
+  }
+
+  .nav-float a:hover  { background-color: #5f95c9; }
+  .nav-inline a:hover { background-color: #5cb83a; }
+</style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- block + inline -->
+    <header>My <span class="highlight">Website</span> Navigation</header>
+
+    <!-- float menu -->
+    <nav class="nav-float">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <!-- clear the float so the next menu starts on a new line -->
+    <div class="clear"></div>
+
+    <!-- inline-block menu -->
+    <nav class="nav-inline">
+      <a href="#">Dashboard</a>
+      <a href="#">Profile</a>
+      <a href="#">Messages</a>
+      <a href="#">Logout</a>
+    </nav>
+
+  </div>
+
+</body>
+</html>
